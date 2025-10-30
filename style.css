@@ -1,0 +1,115 @@
+body {
+    font-family: 'Georgia', serif; /* Use a classic font for quotes */
+    background-color: #f8f0e5; /* Soft, paper-like background */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 600px; /* Wider container for quotes */
+}
+
+h1, h2 {
+    text-align: center;
+    color: #4a4a4a;
+    margin-bottom: 20px;
+}
+
+.input-area {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Spacing between input elements */
+    margin-bottom: 30px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+#quoteText {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    resize: vertical; /* Allow vertical resizing for long quotes */
+    min-height: 80px;
+}
+
+#quoteAuthor {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+#addQuoteBtn {
+    padding: 10px 15px;
+    border: none;
+    background-color: #5c6bc0; /* A nice purple/blue tone */
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+#addQuoteBtn:hover {
+    background-color: #3f51b5;
+}
+
+#quoteList {
+    list-style: none;
+    padding: 0;
+}
+
+#quoteList li {
+    background: #fdfdff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid #ff9800; /* Distinct highlight */
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.quote-text {
+    font-style: italic;
+    color: #222;
+    margin-bottom: 8px;
+    font-size: 1.1em;
+    line-height: 1.4;
+}
+
+.quote-author {
+    font-weight: bold;
+    color: #555;
+    text-align: right;
+    font-size: 0.9em;
+}
+
+/* Style for the delete button inside the quote */
+#quoteList li button {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    font-size: 0.8em;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #aaa;
+    transition: color 0.2s;
+}
+
+#quoteList li button:hover {
+    color: #d9534f;
+}
